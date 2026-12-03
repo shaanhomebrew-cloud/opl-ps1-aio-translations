@@ -741,5 +741,5 @@
     "Ember.Installer.MsgLauncherMissing":  "Hindi natagpuan ang launcHER.ELF sa:\n{0}\n\nMangyaring ilagay ang launcHER.ELF sa Resources/Ember/",
     "Ember.Installer.MsgInstallErrorTitle":  "Error",
     "Ember.Installer.MsgInstallError":  "Hindi ma-install ang larong \u0027{0}\u0027:\n{1}",
-    "_meta.version":  "2"
+    "_meta.version":  "3"
 }

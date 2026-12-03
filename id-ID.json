@@ -741,5 +741,5 @@
     "Ember.Installer.MsgLauncherMissing":  "launcHER.ELF tidak ditemukan di:\n{0}\n\nSilakan letakkan launcHER.ELF di Resources/Ember/",
     "Ember.Installer.MsgInstallErrorTitle":  "Kesalahan",
     "Ember.Installer.MsgInstallError":  "Gagal memasang game \u0027{0}\u0027:\n{1}",
-    "_meta.version":  "2"
+    "_meta.version":  "3"
 }

@@ -741,5 +741,5 @@
     "Ember.Installer.MsgLauncherMissing":  "launcHER.ELF не знайдено за шляхом:\n{0}\n\nБудь ласка, помістіть launcHER.ELF у Resources/Ember/",
     "Ember.Installer.MsgInstallErrorTitle":  "Помилка",
     "Ember.Installer.MsgInstallError":  "Не вдалося встановити гру \u0027{0}\u0027:\n{1}",
-    "_meta.version":  "2"
+    "_meta.version":  "3"
 }

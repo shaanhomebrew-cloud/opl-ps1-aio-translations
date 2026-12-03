@@ -741,5 +741,5 @@
     "Ember.Installer.MsgLauncherMissing":  "لم يتم العثور على launcHER.ELF في:\n{0}\n\nيرجى وضع launcHER.ELF في Resources/Ember/",
     "Ember.Installer.MsgInstallErrorTitle":  "خطأ",
     "Ember.Installer.MsgInstallError":  "فشل تثبيت اللعبة \u0027{0}\u0027:\n{1}",
-    "_meta.version":  "2"
+    "_meta.version":  "3"
 }

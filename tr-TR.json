@@ -741,5 +741,5 @@
     "Ember.Installer.MsgLauncherMissing":  "launcHER.ELF şu konumda bulunamadı:\n{0}\n\nLütfen launcHER.ELF\u0027i Resources/Ember/ klasörüne koyun",
     "Ember.Installer.MsgInstallErrorTitle":  "Hata",
     "Ember.Installer.MsgInstallError":  "\u0027{0}\u0027 oyunu yüklenemedi:\n{1}",
-    "_meta.version":  "2"
+    "_meta.version":  "3"
 }

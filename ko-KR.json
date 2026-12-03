@@ -741,5 +741,5 @@
     "Ember.Installer.MsgLauncherMissing":  "launcHER.ELF를 다음 위치에서 찾을 수 없습니다:\n{0}\n\nlauncHER.ELF를 Resources/Ember/에 배치하십시오",
     "Ember.Installer.MsgInstallErrorTitle":  "오류",
     "Ember.Installer.MsgInstallError":  "게임 \u0027{0}\u0027 설치 실패:\n{1}",
-    "_meta.version":  "2"
+    "_meta.version":  "3"
 }

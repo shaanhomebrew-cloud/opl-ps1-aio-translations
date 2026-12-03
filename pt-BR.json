@@ -738,5 +738,5 @@
     "Ember.BdmaDownload.MsgDownloadCfgBlock":  "CFG atualizados: {0}\nCFG completos  : {1}\nCFG não encontrados: {2}\n",
     "Ember.CreatePartition.ReasonPfsshellError":  "pfsshell relatou um erro.",
     "Ember.CreatePartition.ReasonPartitionNotFound":  "A partição não foi encontrada após a criação.",
-    "_meta.version":  "2"
+    "_meta.version":  "3"
 }

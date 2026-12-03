@@ -741,5 +741,5 @@
     "Ember.Installer.MsgLauncherMissing":  "launcHER.ELF niet gevonden op:\n{0}\n\nPlaats launcHER.ELF in Resources/Ember/",
     "Ember.Installer.MsgInstallErrorTitle":  "Fout",
     "Ember.Installer.MsgInstallError":  "Kan spel \u0027{0}\u0027 niet installeren:\n{1}",
-    "_meta.version":  "2"
+    "_meta.version":  "3"
 }
